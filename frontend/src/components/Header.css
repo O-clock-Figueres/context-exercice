@@ -1,0 +1,53 @@
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 1rem;
+
+  .logo {
+    height: 2.5rem;
+  }
+
+  .login {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+
+    .form {
+      display: flex;
+      gap: 0.4rem;
+
+      input {
+        border: 1px solid #ccc;
+        border-radius: 0.3rem;
+        padding: 0.4rem;
+      }
+
+      .form-btn {
+        background-color: #219cee;
+        color: #fff;
+        border-radius: 0.3rem;
+        border: none;
+      }
+    }
+
+    .login-error {
+      color: #c00;
+      font-weight: bold;
+    }
+  }
+
+  .welcome-message {
+    color: #219cee;
+    font-weight: bold;
+  }
+
+  .logout-btn {
+    background-color: #219cee;
+    color: #fff;
+    border-radius: 0.3rem;
+    border: none;
+    padding: 0.4rem 0.8rem;
+    font-size: 1rem;
+  }
+}

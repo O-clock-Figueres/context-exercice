@@ -1,0 +1,42 @@
+.main-title {
+  margin: 1rem 0;
+  color: #219cee;
+  font-size: 2rem;
+  border-bottom: 1px solid #219cee;
+  padding-bottom: 0.5rem;
+}
+
+.main-subtitle {
+  margin: 0.5rem 0;
+}
+
+.cardContainer {
+  display: grid;
+  grid-template-columns: 50% 50%;
+  gap: 0.5rem;
+
+  .card {
+    border: 1px solid rgb(200, 200, 200);
+    border-radius: 1rem;
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+    padding: 0.5rem;
+
+    .card-btn {
+      display: inline-block;
+      text-align: center;
+      text-decoration: none;
+      padding: 0.4rem 0.8rem;
+      background-color: #219cee;
+      color: #fff;
+      border-radius: 0.3rem;
+      border: none;
+    }
+
+    .card-difficulty {
+      color: #ccc;
+      font-size: 0.8rem;
+    }
+  }
+}
